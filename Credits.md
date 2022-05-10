@@ -90,7 +90,7 @@
 
 [![Recent Star Gazers](https://reporoster.com/stars/deffcolony/HP-Witchcraft-and-Wizardry)](https://github.com/deffcolony/HP-Witchcraft-and-Wizardry/stargazers)
 
-(https://reporoster.com/forks/deffcolony/HP-Witchcraft-and-Wizardry)](https://github.com/deffcolony/HP-Witchcraft-and-Wizardry/network/members)
+[![Recent Forkers](https://reporoster.com/forks/deffcolony/HP-Witchcraft-and-Wizardry)](https://github.com/deffcolony/HP-Witchcraft-and-Wizardry/network/members)
 
 ---
 
