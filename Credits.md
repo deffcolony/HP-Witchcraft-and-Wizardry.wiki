@@ -45,7 +45,8 @@
             <br />
             <sub><b>iaobardar</b></sub>
         </a>
-    </td>
+    </td></tr>
+<tr>
     <td align="center">
         <a href="https://github.com/MurdocTD">
             <img src="https://avatars.githubusercontent.com/u/88719342?v=4" width="80;" alt="MurdocTD"/>
