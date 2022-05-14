@@ -2,7 +2,7 @@
 
 First off, thank you for considering contributing towards HP-Witchcraft-and-Wizardry! 🧙‍♂️ 
 There are several ways that you can help out, and any contributions, however small will always be very much appreciated.
-You will be appropriately credited in the readme - huge thank you to [everyone who has helped](/docs/credits.md) so far 💞
+You will be appropriately credited in the readme - huge thank you to <b><a href="https://github.com/deffcolony/HP-Witchcraft-and-Wizardry/wiki/Credits">everyone who has helped</a></b> so far 💞
 
 </p>
 <p align="center">
