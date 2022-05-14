@@ -81,6 +81,12 @@
             <br />
             <sub><b>thompson937</b></sub>
         </a>
+    <td align="center">
+        <a href="https://github.com/ConnorSunKeeper">
+            <img src="https://avatars.githubusercontent.com/u/105550185?v=4" width="80;" alt="ConnorSunKeeper"/>
+            <br />
+            <sub><b>ConnorSunKeeper</b></sub>
+        </a>
     </td></tr>
 </table>
 <!-- readme: contributors -end -->
