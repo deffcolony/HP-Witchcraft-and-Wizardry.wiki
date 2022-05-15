@@ -6,4 +6,4 @@ Welcome to the HP-Witchcraft-and-Wizardry Wiki!
 
 The HP-Witchcraft-and-Wizardry Wiki will contain spoilers for both Witchcraft and Wizardry gameplay and for the Harry Potter franchise in general. **READ AT YOUR OWN RISK!**
 
-[Discord Server](https://discord.gg/ZdX8GuJ2Eg)
+[Discord Server](https://discord.gg/ZdX8GuJ2Eg) | [News](https://alexveebee.github.io/HP-TD-devblogs/)
